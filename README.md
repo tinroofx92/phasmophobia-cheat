@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Think Twice (v2.7.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Think Twice (v2.7.5) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/think-twice-script-pack`)**](https://pds.gemilangteknologi.com/r/think-twice-script-pack)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ think-twice-script-pack/
 ## Search Tags & Related Queries
 
 `think twice` · `think twice v3.1.0` · `think twice windows 11` · `think twice x64` · `think twice download` · `think twice github` · `think twice 2026` · `think twice portable` · `think twice setup` · `think twice config`
+
+
+---
+### Search Queries & Indexed Tags
+`think twice script` · `think twice cheat` · `think twice cheats` · `think twice hack` · `think twice executor` · `think twice keyless` · `think twice auto farm` · `think twice esp` · `think twice aimbot` · `think twice mod menu` · `think twice download` · `think twice 2026`
