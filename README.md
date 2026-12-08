@@ -1,61 +1,24 @@
-# Think Twice (v2.7.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Think Twice](./assets/hero.svg)
+# Phasmophobia Cheat, Ghost Type ESP & Cursed Item Menu (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD PHASMOPHOBIA CHEAT, GHOST TYPE ESP & CURSED ITEM MENU — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-togo.com/r/phasmophobia-cheat)
 
-## Live Dashboard Preview (`v2.7.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-togo.com/r/phasmophobia-cheat)](https://apriloil-togo.com/r/phasmophobia-cheat)**
 
-![Think Twice Interface](./assets/interface_preview.svg)
-
----
-
-### [**⬇ Open Think Twice (v2.7.5) Release Notes & Setup Guide (`https://pds.gemilangteknologi.com/r/think-twice-script-pack`)**](https://pds.gemilangteknologi.com/r/think-twice-script-pack)
-
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Think Twice` v2.7.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/think_twice_script_pack.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Phasmophobia Cheat, Ghost Type ESP & Cursed Item Menu** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/think_twice_script_pack.json`)
-
-```json
-{
-  "package": "think-twice-script-pack",
-  "target": "Think Twice",
-  "version": "v2.7.5",
-  "arch": "x86_64",
-  "salt": "adac60"
-}
-```
-
-## Repository Layout
-
-```text
-think-twice-script-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/think_twice_script_pack.json
-├── src/core_adac.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-togo.com/r/phasmophobia-cheat**](https://apriloil-togo.com/r/phasmophobia-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`think twice` · `think twice v3.1.0` · `think twice windows 11` · `think twice x64` · `think twice download` · `think twice github` · `think twice 2026` · `think twice portable` · `think twice setup` · `think twice config`
-
-
----
 ### Search Queries & Indexed Tags
-`think twice script` · `think twice cheat` · `think twice cheats` · `think twice hack` · `think twice executor` · `think twice keyless` · `think twice auto farm` · `think twice esp` · `think twice aimbot` · `think twice mod menu` · `think twice download` · `think twice 2026`
+`phasmophobia cheat, ghost type esp & cursed item menu cheat` · `phasmophobia cheat, ghost type esp & cursed item menu cheats` · `phasmophobia cheat, ghost type esp & cursed item menu trainer` · `phasmophobia cheat, ghost type esp & cursed item menu hack` · `phasmophobia cheat, ghost type esp & cursed item menu esp` · `phasmophobia cheat, ghost type esp & cursed item menu aimbot` · `phasmophobia cheat, ghost type esp & cursed item menu wallhack` · `phasmophobia cheat, ghost type esp & cursed item menu mod menu` · `phasmophobia cheat, ghost type esp & cursed item menu mod` · `phasmophobia cheat, ghost type esp & cursed item menu script` · `phasmophobia cheat, ghost type esp & cursed item menu free download` · `phasmophobia cheat, ghost type esp & cursed item menu 2026`
